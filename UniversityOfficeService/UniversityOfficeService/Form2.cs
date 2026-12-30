@@ -1,6 +1,6 @@
 ﻿using System.Windows.Forms;
 
-namespace UniverstiyOfficeService
+namespace UniversityOfficeService
 {
     public partial class Form2 : Form
     {

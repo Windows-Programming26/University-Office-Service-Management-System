@@ -1,4 +1,4 @@
-﻿namespace UniverstiyOfficeService
+﻿namespace UniversityOfficeService
 {
     partial class Form2
     {

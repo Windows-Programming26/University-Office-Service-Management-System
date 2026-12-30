@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 
-namespace UniverstiyOfficeService
+namespace UniversityOfficeService
 {
     public partial class Form1 : Form
     {

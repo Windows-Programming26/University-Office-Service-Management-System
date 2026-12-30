@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace UniverstiyOfficeService.Properties
+namespace UniversityOfficeService.Properties
 {
 
 
